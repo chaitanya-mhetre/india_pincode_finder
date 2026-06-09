@@ -1,5 +1,7 @@
 # 🇮🇳 india_pincode_finder
 
+![India Pincode Finder](https://raw.githubusercontent.com/chaitanya-mhetre/india_pincode_finder/main/screenshots/banner.png)
+
 Find detailed Indian address information (state, district, taluka/block) from a
 valid 6-digit PIN code — fully offline, no API calls. Ideal for logistics, address
 validation, fintech onboarding (KYC), e-commerce, and mapping.

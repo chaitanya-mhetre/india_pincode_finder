@@ -9,6 +9,10 @@ environment:
   sdk: ">=3.0.0 <4.0.0"
   flutter: ">=3.0.0"
 
+screenshots:
+  - description: "India Pincode Finder — offline PIN code to address lookup."
+    path: screenshots/banner.png
+
 dependencies:
   flutter:
     sdk: flutter
