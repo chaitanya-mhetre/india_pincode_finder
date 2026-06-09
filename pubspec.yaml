@@ -1,0 +1,23 @@
+name: india_pincode_finder
+description: Find detailed Indian address information (state, district, taluka) from a 6-digit PIN code. Offline, no API calls. Ideal for logistics, KYC, e-commerce, and mapping.
+version: 1.0.0
+repository: https://github.com/chaitanya-mhetre/india_pincode_finder
+homepage: https://github.com/chaitanya-mhetre/india_pincode_finder
+issue_tracker: https://github.com/chaitanya-mhetre/india_pincode_finder/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  assets:
+    - assets/pincode.json
